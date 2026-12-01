@@ -60,8 +60,10 @@ nav ul a:hover{color:var(--a)}
 .gallery figcaption{position:absolute;left:0;right:0;bottom:0;padding:14px 16px;font-size:.85rem;background:linear-gradient(transparent,#000c)}
 .ph{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:20px;color:var(--muted);font-size:.85rem;border:2px dashed var(--line)}
 /* VIDEO PROMO */
-.promo{margin-top:40px;aspect-ratio:16/9;background:var(--panel);border:1px solid var(--line);border-radius:6px;overflow:hidden;position:relative}
-.promo video{width:100%;height:100%;object-fit:cover}
+.promo{margin:40px auto 0;width:100%;max-width:360px;aspect-ratio:9/16;background:var(--panel);border:1px solid var(--line);border-radius:18px;overflow:hidden;position:relative}
+.promo video{width:100%;height:100%;object-fit:contain;background:#000}
+.promo-h{margin:40px auto 0;width:100%;max-width:900px;aspect-ratio:16/9;background:var(--panel);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.promo-h video{width:100%;height:100%;object-fit:contain;background:#000}
 /* FILOSOFÍA */
 .quote{font:500 clamp(1.4rem,3vw,2.2rem) "Space Grotesk";max-width:850px;border-left:3px solid var(--b);padding-left:24px}
 /* CONTACTO */
@@ -94,7 +96,7 @@ footer{padding:30px 6vw;border-top:1px solid var(--line);text-align:center;color
   <!-- 👉 VIDEO DE FONDO (opcional): coloca un video corto en  assets/video/fondo.mp4
        Si no tienes uno, puedes borrar toda la etiqueta <video> de abajo. -->
   <video autoplay muted loop playsinline>
-    <source src="assets/video/fondo.mp4" type="video/mp4">
+    <source src="assets/video/FONDO" type="video/mp4">
   </video>
   <div class="wrap hero">
     <div class="rv">
@@ -148,17 +150,24 @@ footer{padding:30px 6vw;border-top:1px solid var(--line);text-align:center;color
     </div>
   </div>
 </section>
-
+<!-- 👉 SEGUNDO VIDEO (HORIZONTAL): copia tu video en assets/video/horizontal.mp4 -->
+<div class="promo-h rv">
+  <video controls preload="metadata">
+    <source src="assets/video/Vídeo4_003.mp4"video/mp4">
+    Tu navegador no soporta video.
+  </video>
+</div>
 <!-- ================= PROYECTOS ================= -->
 <section id="proyectos">
   <div class="wrap">
-    <span class="tag">Proyectos</span><h2>Portafolio</h2>
+    <span class="tag">Proyectos</span><h2>Portafolio
+    LINK DEL VIDE https://drive.google.com/file/d/19cLV3ut8rSNM1PZWw5UUzpkyJAnXC4RA/view?usp=sharing</h2>
 
     <!-- 👉 VIDEO PROMOCIONAL: copia tu video en  assets/video/promocional.mp4
          (si tu archivo se llama distinto, cambia el nombre en src="..."). -->
     <div class="promo rv">
       <video controls preload="metadata" poster="assets/img/portada-video.jpg">
-        <source src="assets/video/promocional.mp4" type="video/mp4">
+        <source src="assets/video/1201.mp4" type="video/mp4">
         Tu navegador no soporta video.
       </video>
     </div>
@@ -166,12 +175,12 @@ footer{padding:30px 6vw;border-top:1px solid var(--line);text-align:center;color
     <!-- 👉 IMÁGENES: copia tus fotos/renders en  assets/img/  con estos nombres
          (o cambia el src por el nombre de tu archivo). Si falta una imagen, se muestra un recuadro guía. -->
     <div class="gallery">
-      <figure class="rv"><img src="assets/img/proyecto-1.jpg" alt="Proyecto 1"><figcaption>Proyecto 1 · Render exterior</figcaption></figure>
-      <figure class="rv"><img src="assets/img/proyecto-2.jpg" alt="Proyecto 2"><figcaption>Proyecto 2 · Render interior</figcaption></figure>
-      <figure class="rv"><img src="assets/img/proyecto-3.jpg" alt="Proyecto 3"><figcaption>Proyecto 3 · Modelo 3D</figcaption></figure>
-      <figure class="rv"><img src="assets/img/proyecto-4.jpg" alt="Proyecto 4"><figcaption>Proyecto 4 · Planimetría</figcaption></figure>
-      <figure class="rv"><img src="assets/img/proyecto-5.jpg" alt="Proyecto 5"><figcaption>Proyecto 5 · Presentación digital</figcaption></figure>
-      <figure class="rv"><img src="assets/img/proyecto-6.jpg" alt="Proyecto 6"><figcaption>Proyecto 6 · Detalle</figcaption></figure>
+      <figure class="rv"><img src="assets/img/Exterior.jpeg" alt="Proyecto 1"><figcaption>Proyecto 1 · Render exterior</figcaption></figure>
+      <figure class="rv"><img src="assets/img/proyecto-2.jpg" alt="Proyecto 2"><figcaption>Proyecto 2 · Render interir</figcaption></figure>
+      <figure class="rv"><img src="assets/img/Modelo_3D.jpg" alt="Proyecto 3"><figcaption>Proyecto 3 · Modelo 3D</figcaption></figure>
+      <figure class="rv"><img src="assets/img/Plano_Estructural.jpg" alt="Proyecto 4"><figcaption>Proyecto 4 · Planimetría</figcaption></figure>
+      <figure class="rv"><img src="assets/img/qR rEALIDAD AUMENTADA.jpeg" alt="Proyecto 5"><figcaption>Proyecto 5 · Presentación Digital Realidad aumentada</figcaption></figure>
+      <figure class="rv"><img src="assets/img/dETA.jpeg" alt="Proyecto 6"><figcaption>Proyecto 6 · Detalle</figcaption></figure>
     </div>
   </div>
 </section>
